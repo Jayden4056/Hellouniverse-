@@ -3,7 +3,7 @@ public class Fish{
   private String type;
   
   public Fish(){
-	this.type="robin";
+	this.type="salmon";
   }
   
   public void setType (String species){
@@ -17,4 +17,5 @@ public class Fish{
   public void fly(){
 	System.out.print("splash splash splash");
   }
+
 }
